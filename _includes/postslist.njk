@@ -1,0 +1,11 @@
+<div class="postlist">
+{%- for post in postslist | reverse %}
+	<div class="postlist-item">
+		{% if post.data.coverImg %}<img src="{{ post.data.coverImg }}" alt="{{ post.data.coverAlt }}" />{% endif %}
+		<div class="container">
+			<a href="{{ post.url }}" class="postlist-link">{% if post.data.title %}{{ post.data.title }}{% else %}<code>{{ post.url }}</code>{% endif %}</a>
+			<time class="postlist-date" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate("LLLL yyyy") }}</time>
+		</div>
+	</div>
+{%- endfor %}
+</div>
