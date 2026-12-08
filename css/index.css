@@ -32,6 +32,10 @@
 		--text-color-link-visited: #6c71c4;
 
 		--background-color: #002b36;
+		
+		img {
+			filter: brightness(0.88) contrast(0.96);
+		}
 	}
 }
 
